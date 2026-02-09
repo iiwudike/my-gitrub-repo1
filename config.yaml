@@ -52,11 +52,11 @@ features:
 # =============================================================================
 # Uncomment the following section when implementing user authentication:
 
-# authentication:
-#   enabled: true
-#   provider: "local"
-#   session_timeout: 3600  # 1 hour
-#   max_attempts: 5
+authentication:
+  enabled: true
+  provider: "local"
+  session_timeout: 3600  # 1 hour
+  max_attempts: 5
 
 # =============================================================================
 # API Settings
